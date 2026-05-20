@@ -1,0 +1,7 @@
+kafka-python-ng==2.2.2
+psycopg2-binary>=2.9.10
+datasets
+pyarrow
+streamlit
+plotly
+psycopg2-binary
